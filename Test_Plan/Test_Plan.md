@@ -64,9 +64,9 @@ The following testing techniques and types are used:
 | Test Cases — Login | TC_LOGIN.md | Completed |
 | Test Cases — Cart | TC_CART.md | Completed |
 | Test Cases — Products | TC_PRODUCTS.md | Completed |
-| Test Cases — API | TC_API.md | In progress |
+| Test Cases — API | TC_API.md | Completed |
 | Bug Report — Login | BUG_LOGIN_01.md | Completed |
 | Bug Report — Cart | BUG_CART_01.md | Completed |
 | Bug Report — API | BUG_API_01.md | Completed |
-| Postman Collection — API | API/Automation_Exercise_API.postman_collection.json | In progress |
-| Test Summary Report | — | Not prepared yet |
+| Postman Collection — API | API/Automation_Exercise_API.postman_collection.json | Completed |
+| Test Summary Report | Test_Summary_Report.md | Completed |
